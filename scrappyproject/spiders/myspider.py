@@ -2,7 +2,7 @@ import scrapy
 
 class BookSpider(scrapy.Spider):
     name = "myspider"
-    start_urls = ["http://books.toscrape.com"]
+    start_urls = ["https://www.rozee.pk/mm-solutions-full-stack-developer-jobs-1856332"]
 
     def parse(self, response):
 
